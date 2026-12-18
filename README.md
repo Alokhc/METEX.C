@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="vid/Metex-intro.mp4"><img src="vid/poster.png" alt="Metex: watch the 40-second intro" width="100%"></a>
+<a href="vid/Metex-intro.mp4"><img src="poster.png" alt="Metex: watch the 40-second intro" width="100%"></a>
 
 # Metex
 
